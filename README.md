@@ -37,6 +37,14 @@ gemini_health_app/
 └── README.md
 ```
 
+## Live Project Images
+
+<img width="1905" height="905" alt="image" src="https://github.com/user-attachments/assets/26e54d52-6c94-41a8-9843-9a4d40a71393" />
+
+<img width="1917" height="888" alt="image" src="https://github.com/user-attachments/assets/6f8119dd-32fd-4b7b-b30d-2dcca13aea6a" />
+
+
+
 ## 🚀 Getting Started
 
 ### 1. Prerequisites
